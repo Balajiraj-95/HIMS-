@@ -6,6 +6,8 @@ import {
   FaClock,
   FaClipboardCheck,
   FaClipboardList,
+  FaEdit,
+  FaTimes,
 } from "react-icons/fa";
 import {
   FaHospital,
@@ -22,14 +24,14 @@ import Layout from "../../Layout/Layout";
 
 const Insurance = () => {
   const [selectedCard, setSelectedCard] = useState("billing");
-
+  const [editModal, setEditModal] = useState(false);
   const [selectedInsurance, setSelectedInsurance] = useState(null);
   const [isModalOpen, setIsModalOpen] = useState(false);
   const cards = [
     {
       key: "billing",
       title: "Total Billing Amount",
-      value: "₹ 25,80,000",
+      value: "INR  25,80,000",
       sub: "All Billing",
       icon: <FaFileInvoiceDollar size={15} />,
       bg: "bg-blue-50",
@@ -39,7 +41,7 @@ const Insurance = () => {
     {
       key: "approved",
       title: "Approved Amount",
-      value: "₹ 15,60,000",
+      value: "INR  15,60,000",
       sub: "60.47% of Total",
       icon: <FaShieldAlt size={15} />,
       bg: "bg-green-50",
@@ -49,7 +51,7 @@ const Insurance = () => {
     {
       key: "rejected",
       title: "Rejected Amount",
-      value: "₹ 4,20,000",
+      value: "INR  4,20,000",
       sub: "16.28% of Total",
       icon: <FaTimesCircle size={15} />,
       bg: "bg-red-50",
@@ -59,7 +61,7 @@ const Insurance = () => {
     {
       key: "pending",
       title: "Pending Amount",
-      value: "₹ 6,00,000",
+      value: "INR  6,00,000",
       sub: "23.26% of Total",
       icon: <FaClock size={15} />,
       bg: "bg-orange-50",
@@ -113,73 +115,80 @@ const Insurance = () => {
       provider: "Star Health",
       policy: "SH12345678",
       holder: "Ramesh Kumar",
-      billing: "₹ 5,00,000",
-      approved: "₹ 3,20,000",
-      rejected: "₹ 70,000",
-      pending: "₹ 1,10,000",
+      billing: "INR  5,00,000",
+      approved: "INR  3,20,000",
+      rejected: "INR  70,000",
+      pending: "INR  1,10,000",
       status: "Partially Approved",
+      paymentStatus: "Partially Paid",
     },
     {
       provider: "ICICI Lombard",
       policy: "IC123456789",
       holder: "Suresh Babu",
-      billing: "₹ 3,80,000",
-      approved: "₹ 2,80,000",
-      rejected: "₹ 50,000",
-      pending: "₹ 50,000",
+      billing: "INR  3,80,000",
+      approved: "INR  2,80,000",
+      rejected: "INR  50,000",
+      pending: "INR  50,000",
       status: "Partially Approved",
+      paymentStatus: "Partially Paid",
     },
     {
       provider: "Bajaj Allianz",
       policy: "BAJ1234567",
       holder: "Anita Sharma",
-      billing: "₹ 2,75,000",
-      approved: "₹ 2,05,000",
-      rejected: "₹ 30,000",
-      pending: "₹ 40,000",
+      billing: "INR  2,75,000",
+      approved: "INR  2,05,000",
+      rejected: "INR  30,000",
+      pending: "INR  40,000",
       status: "Partially Approved",
+      paymentStatus: "Partially Paid",
     },
-    {
-      provider: "Religare",
-      policy: "REL1234567",
-      holder: "Vikram Singh",
-      billing: "₹ 4,10,000",
-      approved: "₹ 2,70,000",
-      rejected: "₹ 80,000",
-      pending: "₹ 60,000",
-      status: "Partially Approved",
-    },
-    {
-      provider: "HDFC ERGO",
-      policy: "HDF1234567",
-      holder: "Meena Devi",
-      billing: "₹ 2,15,000",
-      approved: "₹ 1,85,000",
-      rejected: "₹ 25,000",
-      pending: "₹ 5,000",
-      status: "Approved",
-    },
+    // {
+    //   provider: "Religare",
+    //   policy: "REL1234567",
+    //   holder: "Vikram Singh",
+    //   billing: "INR  4,10,000",
+    //   approved: "INR  2,70,000",
+    //   rejected: "INR  80,000",
+    //   pending: "INR  60,000",
+    //   status: "Partially Approved",
+    //   paymentStatus: "Partially Paid",
+    // },
+    // {
+    //   provider: "HDFC ERGO",
+    //   policy: "HDF1234567",
+    //   holder: "Meena Devi",
+    //   billing: "INR  2,15,000",
+    //   approved: "INR  1,85,000",
+    //   rejected: "INR  25,000",
+    //   pending: "INR  5,000",
+    //   status: "Approved",
+    //   paymentStatus: "Paid",
+    // },
 
     // Approved Claims
     {
       provider: "Niva Bupa",
       policy: "NB123456",
       holder: "Kiran Kumar",
-      billing: "₹ 6,00,000",
-      approved: "₹ 5,50,000",
-      rejected: "₹ 0",
-      pending: "₹ 0",
+      billing: "INR  6,00,000",
+      approved: "INR  5,50,000",
+      rejected: "INR  0",
+      pending: "INR  0",
       status: "Approved",
+      paymentStatus: "Paid",
     },
     {
       provider: "Care Health",
       policy: "CH654321",
       holder: "Sathya Priya",
-      billing: "₹ 4,50,000",
-      approved: "₹ 4,20,000",
-      rejected: "₹ 0",
-      pending: "₹ 0",
+      billing: "INR  4,50,000",
+      approved: "INR  4,20,000",
+      rejected: "INR  0",
+      pending: "INR  0",
       status: "Approved",
+      paymentStatus: "Paid",
     },
 
     // Rejected Claims
@@ -187,31 +196,34 @@ const Insurance = () => {
       provider: "Medi Assist",
       policy: "MA789456",
       holder: "Arun Kumar",
-      billing: "₹ 1,80,000",
-      approved: "₹ 0",
-      rejected: "₹ 1,80,000",
-      pending: "₹ 0",
+      billing: "INR  1,80,000",
+      approved: "INR  0",
+      rejected: "INR  1,80,000",
+      pending: "INR  0",
       status: "Rejected",
+      paymentStatus: "Pending",
     },
     {
       provider: "ManipalCigna",
       policy: "MC456789",
       holder: "Divya Shree",
-      billing: "₹ 2,25,000",
-      approved: "₹ 0",
-      rejected: "₹ 2,25,000",
-      pending: "₹ 0",
+      billing: "INR  2,25,000",
+      approved: "INR  0",
+      rejected: "INR  2,25,000",
+      pending: "INR  0",
       status: "Rejected",
+      paymentStatus: "Pending",
     },
     {
       provider: "Aditya Birla Health",
       policy: "ABH852741",
       holder: "Prakash Raj",
-      billing: "₹ 3,10,000",
-      approved: "₹ 0",
-      rejected: "₹ 3,10,000",
-      pending: "₹ 0",
+      billing: "INR  3,10,000",
+      approved: "INR  0",
+      rejected: "INR  3,10,000",
+      pending: "INR  0",
       status: "Rejected",
+      paymentStatus: "Pending",
     },
 
     // Pending Claims
@@ -219,83 +231,90 @@ const Insurance = () => {
       provider: "Star Health",
       policy: "SH998877",
       holder: "Lavanya",
-      billing: "₹ 3,75,000",
-      approved: "₹ 0",
-      rejected: "₹ 0",
-      pending: "₹ 3,75,000",
+      billing: "INR  3,75,000",
+      approved: "INR  0",
+      rejected: "INR  0",
+      pending: "INR  3,75,000",
       status: "Pending",
+      paymentStatus: "Pending",
     },
     {
       provider: "ICICI Lombard",
       policy: "IC554433",
       holder: "Hari Krishnan",
-      billing: "₹ 2,60,000",
-      approved: "₹ 0",
-      rejected: "₹ 0",
-      pending: "₹ 2,60,000",
+      billing: "INR  2,60,000",
+      approved: "INR  0",
+      rejected: "INR  0",
+      pending: "INR  2,60,000",
       status: "Pending",
+      paymentStatus: "Pending",
     },
     {
       provider: "Bajaj Allianz",
       policy: "BA111222",
       holder: "Sneha Reddy",
-      billing: "₹ 4,20,000",
-      approved: "₹ 0",
-      rejected: "₹ 0",
-      pending: "₹ 4,20,000",
+      billing: "INR  4,20,000",
+      approved: "INR  0",
+      rejected: "INR  0",
+      pending: "INR  4,20,000",
       status: "Pending",
+      paymentStatus: "Pending",
     },
-
     // Additional Mixed Records
     {
       provider: "Reliance General",
       policy: "RG223344",
       holder: "Mohan Raj",
-      billing: "₹ 5,40,000",
-      approved: "₹ 3,40,000",
-      rejected: "₹ 50,000",
-      pending: "₹ 1,50,000",
+      billing: "INR  5,40,000",
+      approved: "INR  3,40,000",
+      rejected: "INR  50,000",
+      pending: "INR  1,50,000",
       status: "Partially Approved",
+      paymentStatus: "Partially Paid",
     },
     {
       provider: "Future Generali",
       policy: "FG556677",
       holder: "Deepika",
-      billing: "₹ 2,90,000",
-      approved: "₹ 2,20,000",
-      rejected: "₹ 20,000",
-      pending: "₹ 50,000",
+      billing: "INR  2,90,000",
+      approved: "INR  2,20,000",
+      rejected: "INR  20,000",
+      pending: "INR  50,000",
       status: "Partially Approved",
+      paymentStatus: "Partially Paid",
     },
     {
       provider: "Tata AIG",
       policy: "TA998811",
       holder: "Vignesh",
-      billing: "₹ 6,75,000",
-      approved: "₹ 5,25,000",
-      rejected: "₹ 50,000",
-      pending: "₹ 1,00,000",
+      billing: "INR  6,75,000",
+      approved: "INR  5,25,000",
+      rejected: "INR  50,000",
+      pending: "INR  1,00,000",
       status: "Partially Approved",
+      paymentStatus: "Partially Paid",
     },
     {
       provider: "United India",
       policy: "UI741852",
       holder: "Sangeetha",
-      billing: "₹ 3,30,000",
-      approved: "₹ 3,30,000",
-      rejected: "₹ 0",
-      pending: "₹ 0",
+      billing: "INR  3,30,000",
+      approved: "INR  3,30,000",
+      rejected: "INR  0",
+      pending: "INR  0",
       status: "Approved",
+      paymentStatus: "Paid",
     },
     {
       provider: "Oriental Insurance",
       policy: "OI963258",
       holder: "Ravi Chandran",
-      billing: "₹ 1,95,000",
-      approved: "₹ 0",
-      rejected: "₹ 1,95,000",
-      pending: "₹ 0",
+      billing: "INR  1,95,000",
+      approved: "INR  0",
+      rejected: "INR  1,95,000",
+      pending: "INR  0",
       status: "Rejected",
+      paymentStatus: "Pending",
     },
   ];
 
@@ -385,7 +404,9 @@ const Insurance = () => {
                   <th className="p-3">Approved Amount</th>
                   <th className="p-3">Rejected Amount</th>
                   <th className="p-3">Pending Amount</th>
-                  <th className="p-3">Status</th>
+                  <th className="p-3">Claim Status</th>
+                  <th className="p-3">Payment Status</th>
+                  <th className="p-3">Action</th>
                 </tr>
               </thead>
 
@@ -422,6 +443,31 @@ const Insurance = () => {
                       >
                         {item.status}
                       </span>
+                    </td>
+                    <td className="p-3">
+                      <span
+                        className={`px-3 py-1 rounded-full text-xs ${
+                          item.paymentStatus === "Paid"
+                            ? "bg-green-100 text-green-600"
+                            : item.paymentStatus === "Pending"
+                              ? "bg-yellow-100 text-yellow-700"
+                              : item.paymentStatus === "Partially Paid"
+                                ? "bg-blue-100 text-blue-600"
+                                : "bg-red-100 text-red-600"
+                        }`}
+                      >
+                        {item.paymentStatus}
+                      </span>
+                    </td>
+                    <td className="p-3">
+                      <FaEdit
+                        className="text-blue-600 cursor-pointer"
+                        onClick={(e) => {
+                          e.stopPropagation();
+                          setSelectedInsurance(item);
+                          setEditModal(true);
+                        }}
+                      />
                     </td>
                   </tr>
                 ))}
@@ -513,7 +559,9 @@ const Insurance = () => {
                     <FaShieldAlt className="text-blue-500 text-xl mb-2" />
                     <div>
                       <p className="text-xs text-gray-500">Coverage Amount</p>
-                      <p className="font-semibold text-slate-800">₹ 5,00,000</p>
+                      <p className="font-semibold text-slate-800">
+                        INR 5,00,000
+                      </p>
                     </div>
                   </div>
 
@@ -521,7 +569,9 @@ const Insurance = () => {
                     <FaMoneyBillWave className="text-green-500 text-xl mb-2" />
                     <div>
                       <p className="text-xs text-gray-500">Balance Coverage</p>
-                      <p className="font-semibold text-slate-800">₹ 1,80,000</p>
+                      <p className="font-semibold text-slate-800">
+                        INR 1,80,000
+                      </p>
                     </div>
                   </div>
 
@@ -545,6 +595,119 @@ const Insurance = () => {
                     </div>
                   </div>
                 </div>
+              </div>
+            </div>
+          </div>
+        )}
+
+        {editModal && (
+          <div className="fixed inset-0 bg-black/40 z-50 flex items-center justify-center p-4">
+            <div className="bg-white w-full max-w-2xl rounded-2xl overflow-hidden">
+              {/* Header */}
+              <div className="flex items-center justify-between px-6 py-4 border-b">
+                <div>
+                  <h2 className="text-lg font-bold text-slate-800">
+                    Edit Insurance Claim
+                  </h2>
+                  <p className="text-xs text-slate-500 mt-1">
+                    Update claim and payment information
+                  </p>
+                </div>
+
+                <button
+                  onClick={() => setEditModal(false)}
+                  className="w-8 h-8 rounded-md bg-slate-100 flex items-center justify-center"
+                >
+                  <FaTimes />
+                </button>
+              </div>
+
+              {/* Body */}
+              <div className="p-6">
+                <div className="grid grid-cols-2 gap-4">
+                  {/* Approved Amount */}
+                  <div>
+                    <label className="text-[13px] font-semibold">
+                      Approved Amount
+                    </label>
+
+                    <input
+                      type="text"
+                      placeholder="Enter approved amount"
+                      defaultValue={selectedInsurance?.approved}
+                      className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none"
+                    />
+                  </div>
+
+                  {/* Rejected Amount */}
+                  <div>
+                    <label className="text-[13px] font-semibold">
+                      Rejected Amount
+                    </label>
+
+                    <input
+                      type="text"
+                      placeholder="Enter rejected amount"
+                      defaultValue={selectedInsurance?.rejected}
+                      className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none"
+                    />
+                  </div>
+
+                  {/* Pending Amount */}
+                  <div className="">
+                    <label className="text-[13px] font-semibold">
+                      Pending Amount
+                    </label>
+
+                    <input
+                      type="text"
+                      placeholder="Enter pending amount"
+                      defaultValue={selectedInsurance?.pending}
+                      className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none"
+                    />
+                  </div>
+                  {/* Claim Status */}
+                  <div>
+                    <label className="text-[13px] font-semibold">
+                      Claim Status
+                    </label>
+
+                    <select className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none">
+                      <option>Approved</option>
+                      <option>Partially Approved</option>
+                      <option>Pending</option>
+                      <option>Rejected</option>
+                    </select>
+                  </div>
+
+                  {/* Payment Status */}
+                  <div>
+                    <label className="text-[13px] font-semibold">
+                      Payment Status
+                    </label>
+
+                    <select className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none">
+                      <option>Paid</option>
+                      <option>Partially Paid</option>
+                      <option>Pending</option>
+                      <option>Failed</option>
+                    </select>
+                  </div>
+                </div>
+              </div>
+
+              {/* Footer */}
+              <div className="flex justify-end gap-3 px-6 py-4 border-t">
+                <button
+                  onClick={() => setEditModal(false)}
+                  className="h-10 px-5 border border-[#e5e7eb] rounded-md text-sm font-medium"
+                >
+                  Cancel
+                </button>
+
+                <button className="h-10 px-5 bg-blue-600 text-white rounded-md text-sm font-medium">
+                  Update Claim
+                </button>
               </div>
             </div>
           </div>

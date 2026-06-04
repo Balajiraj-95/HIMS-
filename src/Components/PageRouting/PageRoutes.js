@@ -30,7 +30,10 @@ const APP_ROUTES = {
     CHANGEPASSWORD: "/change-password",
     ORDERS: "/orders",
     PAYMENTS: "/payments",
-  
+    ICMASTER: "/ic-master",
+    TPAMASTER: "/tpa-master",
+    IPMASTER: "/ip-master",
+
   };
   
   export { APP_ROUTES };

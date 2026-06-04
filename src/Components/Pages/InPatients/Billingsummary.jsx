@@ -26,17 +26,17 @@ const Billingsummary = () => {
   const payments = [
     {
       title: "Patient Payable Amount",
-      amount: "₹8,000.00",
+      amount: "INR 8,000.00",
       color: "bg-purple-500",
     },
     {
       title: "Paid Amount",
-      amount: "₹5,000.00",
+      amount: "INR 5,000.00",
       color: "bg-green-500",
     },
     {
       title: "Outstanding Amount",
-      amount: "₹3,000.00",
+      amount: "INR 3,000.00",
       color: "bg-orange-500",
     },
     {
@@ -64,35 +64,35 @@ const Billingsummary = () => {
     {
       icon: <FaFileInvoiceDollar />,
       title: "Total Hospital Bill",
-      amount: "₹26,000.00",
+      amount: "INR 26,000.00",
       bg: "bg-blue-50",
       text: "text-blue-600",
     },
     {
       icon: <FaShieldAlt />,
       title: "Insurance Paid",
-      amount: "₹18,000.00",
+      amount: "INR 18,000.00",
       bg: "bg-green-50",
       text: "text-green-600",
     },
     {
       icon: <FaUser />,
       title: "Patient Share",
-      amount: "₹8,000.00",
+      amount: "INR 8,000.00",
       bg: "bg-orange-50",
       text: "text-orange-500",
     },
     {
       icon: <FaMoneyBillWave />,
       title: "Paid Amount",
-      amount: "₹5,000.00",
+      amount: "INR 5,000.00",
       bg: "bg-purple-50",
       text: "text-purple-600",
     },
     {
       icon: <FaHandHoldingUsd />,
       title: "Balance Amount",
-      amount: "₹3,000.00",
+      amount: "INR 3,000.00",
       bg: "bg-red-50",
       text: "text-red-500",
     },
@@ -115,7 +115,7 @@ const Billingsummary = () => {
               <tr>
                 <th className="text-left p-2">#</th>
                 <th className="text-left p-2">Particulars</th>
-                <th className="text-right p-2">Amount (₹)</th>
+                <th className="text-right p-2">Amount (INR )</th>
               </tr>
             </thead>
             <tbody>
@@ -147,37 +147,37 @@ const Billingsummary = () => {
           <div className="p-3 space-y-3 text-xs">
             <div className="flex justify-between">
               <span>Total Bill Amount</span>
-              <span className="font-semibold">₹26,000.00</span>
+              <span className="font-semibold">INR 26,000.00</span>
             </div>
 
             <div className="flex justify-between text-blue-600">
               <span>Insurance Eligible Amount</span>
-              <span>₹20,000.00</span>
+              <span>INR 20,000.00</span>
             </div>
 
             <div className="flex justify-between text-green-600">
               <span>Insurance Approved Amount</span>
-              <span>₹18,000.00</span>
+              <span>INR 18,000.00</span>
             </div>
 
             <div className="flex justify-between text-orange-500">
               <span>Insurance Deduction</span>
-              <span>₹2,000.00</span>
+              <span>INR 2,000.00</span>
             </div>
 
             <div className="flex justify-between text-purple-600">
               <span>Co-payment (Patient Share)</span>
-              <span>₹1,000.00</span>
+              <span>INR 1,000.00</span>
             </div>
 
             <div className="flex justify-between text-red-500">
               <span>Non-covered Charges</span>
-              <span>₹5,000.00</span>
+              <span>INR 5,000.00</span>
             </div>
 
             <div className="bg-green-50 rounded-lg p-2 flex justify-between text-green-700 font-semibold">
               <span>Patient Payable Amount</span>
-              <span>₹8,000.00</span>
+              <span>INR 8,000.00</span>
             </div>
           </div>
         </div>
@@ -243,7 +243,7 @@ const Billingsummary = () => {
 
           <div className="p-3 border-t text-blue-600 text-xs font-semibold flex justify-between">
             <span>Total Paid Amount</span>
-            <span>₹5,000.00</span>
+            <span>INR 5,000.00</span>
           </div>
         </div>
 

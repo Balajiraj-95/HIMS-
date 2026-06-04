@@ -106,7 +106,7 @@ function IPDetails() {
                     Star Health Insurance
                   </h2>
                   <h3 className="text-sm font-sans font-semibold ">
-                    ₹5,00,000
+                    INR 5,00,000
                   </h3>
                   <button
                     className="bg-[#5b5bd6] text-white px-2 py-1 rounded-lg text-xs font-sans font-semibold hover:bg-[#4a48b0]"
@@ -492,9 +492,9 @@ function IPDetails() {
                   ["Insurance", "Star Health"],
                   ["Approval Status", "Approved"],
                   ["Package", "Cardiac Care Package"],
-                  ["Advance Paid", "₹ 25,000"],
-                  ["Current Bill", "₹ 48,750"],
-                  ["Pending Amount", "₹ 23,750"],
+                  ["Advance Paid", "INR25,000"],
+                  ["Current Bill", "INR48,750"],
+                  ["Pending Amount", "INR23,750"],
                 ].map((item, i) => (
                   <div key={i} className="flex justify-between">
                     <p className="text-[#6b7280]">{item[0]}</p>
@@ -547,136 +547,539 @@ function IPDetails() {
               </div>
 
               {/* BODY */}
-              <div className="flex-1 overflow-y-auto scrollHide">
-                <div className="p-6 grid grid-cols-2 gap-5">
-                  {/* PATIENT NAME */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Patient Name
+              <div className="flex-1 overflow-y-auto scrollHide p-3">
+                <div className="col-span-2 border border-[#e5e7eb] rounded-2xl p-5">
+                  <h3 className="text-[15px] font-bold text-[#111827] mb-4">
+                    Patient Information
+                  </h3>
+
+                  <div className="grid grid-cols-3 gap-4">
+                    {/* Patient Name */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Patient Name
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter patient name"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* UHID */}
+                    <div>
+                      <label className="text-[13px] font-semibold">UHID</label>
+                      <input
+                        type="text"
+                        placeholder="Enter UHID number"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Aadhaar Number
+                      </label>
+
+                      <input
+                        type="text"
+                        placeholder="Enter Aadhaar number"
+                        maxLength={12}
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Age */}
+                    <div>
+                      <label className="text-[13px] font-semibold">Age</label>
+                      <input
+                        type="number"
+                        placeholder="Enter age"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Gender */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Gender
+                      </label>
+                      <select className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]">
+                        <option>Select Gender</option>
+                        <option>Male</option>
+                        <option>Female</option>
+                        <option>Other</option>
+                      </select>
+                    </div>
+
+                    {/* Mobile */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Mobile Number
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter mobile number"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="col-span-2 border border-[#e5e7eb] rounded-2xl p-5 mt-3">
+                  <h3 className="text-[15px] font-bold text-[#111827] mb-4">
+                    Hospitalization Details
+                  </h3>
+
+                  <div className="grid grid-cols-3 gap-4">
+                    {/* IP Number */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        IP Number
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter IP number"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Admission Date */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Admission Date
+                      </label>
+                      <input
+                        type="date"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Expected Discharge */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Expected Discharge
+                      </label>
+                      <input
+                        type="date"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Treating Doctor */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Treating Doctor
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter doctor name"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Department */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Department
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter department"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Ward / Room Number */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Ward / Room No
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter ward or room number"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="col-span-2 border border-[#e5e7eb] rounded-2xl p-5 mt-3">
+                  <h3 className="text-[15px] font-bold text-[#111827] mb-4">
+                    Clinical Details
+                  </h3>
+
+                  <div className="grid grid-cols-3 gap-4">
+                    {/* ICD Code */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        ICD Code
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter ICD code"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Procedure */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Procedure
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter procedure"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Surgery Date */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Surgery Date
+                      </label>
+                      <input
+                        type="date"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Diagnosis */}
+                    <div className="col-span-3">
+                      <label className="text-[13px] font-semibold">
+                        Diagnosis
+                      </label>
+                      <textarea
+                        rows={2}
+                        placeholder="Enter diagnosis details..."
+                        className="w-full border border-[#e5e7eb] rounded-md mt-2 p-4 text-[13px] outline-none resize-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="col-span-2 border border-[#e5e7eb] rounded-2xl p-5 mt-3">
+                  <h3 className="text-[15px] font-bold text-[#111827] mb-4">
+                    Claim Amount Details
+                  </h3>
+
+                  <div className="grid grid-cols-3 gap-4">
+                    {/* Total Bill Amount */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Total Bill Amount
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter total bill amount"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Room Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Room Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter room charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Pharmacy Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Pharmacy Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter pharmacy charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Lab Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Lab Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter lab charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Radiology Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Radiology Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter radiology charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Procedure Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Procedure Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter procedure charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Doctor Consultation Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Doctor Consultation Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter consultation charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Consumables Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Consumables Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter consumables charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Other Charges */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Other Charges
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter other charges"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="col-span-2 border border-[#e5e7eb] rounded-2xl p-5 mt-3">
+                  <h3 className="text-[15px] font-bold text-[#111827] mb-4">
+                    Insurance Information
+                  </h3>
+
+                  <div className="grid grid-cols-3 gap-4">
+                    {/* Insurance Company */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Insurance Company Name
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter insurance company name"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* TPA */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        TPA Name
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter TPA name"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Policy Number */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Policy Number
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter policy number"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Policy Holder */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Policy Holder Name
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter policy holder name"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Insurance Card Number
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter insurance card number"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                    {/* Sum Insured */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Sum Insured
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter insured amount"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                  </div>
+                </div>
+
+                <div className="col-span-2 border border-[#e5e7eb] rounded-2xl p-5 mt-3">
+                  <h3 className="text-[15px] font-bold text-[#111827] mb-4">
+                    Claim Details
+                  </h3>
+
+                  <div className="grid grid-cols-3 gap-4">
+                    {/* Claim Type */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Claim Type
+                      </label>
+                      <select className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]">
+                        <option>Select Claim Type</option>
+                        <option>Cashless</option>
+                        <option>Reimbursement</option>
+                      </select>
+                    </div>
+
+                    {/* Claim Amount */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Claim Amount
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter claim amount"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Pre-Auth Number */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Pre-Auth Number
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter pre-auth number"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Claim Status */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Claim Status
+                      </label>
+
+                      <div className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 flex items-center bg-slate-50 text-[13px] text-slate-700">
+                        Draft
+                      </div>
+                    </div>
+
+                    {/* Estimated Cost */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Estimated Cost
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter estimated cost"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+
+                    {/* Requested Amount */}
+                    <div>
+                      <label className="text-[13px] font-semibold">
+                        Requested Amount
+                      </label>
+                      <input
+                        type="text"
+                        placeholder="Enter requested amount"
+                        className="w-full h-11 border border-[#e5e7eb] rounded-md mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+                      />
+                    </div>
+                  </div>
+                </div>
+                <div className="col-span-2 border border-[#e5e7eb] rounded-2xl p-5 mt-3">
+                  <h3 className="text-[15px] font-bold text-[#111827] mb-4">
+                    Documents Upload
+                  </h3>
+
+                  <div className="grid grid-cols-2 gap-4 mb-4">
+                    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+                      <input type="checkbox" />
+                      Insurance Card Copy
+                    </label>
+                    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+                      <input type="checkbox" />
+                      Policy Copy
+                    </label>
+                    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+                      <input type="checkbox" />
+                      Aadhaar Card Copy
                     </label>
 
-                    <input
-                      type="text"
-                      defaultValue="Ravi Kumar"
-                      className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* UHID */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      UHID Number
+                    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+                      <input type="checkbox" />
+                      Admission Note
                     </label>
 
-                    <input
-                      type="text"
-                      defaultValue="UHID-2026-10234"
-                      className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* INSURANCE COMPANY */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Insurance Company
+                    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+                      <input type="checkbox" />
+                      Investigation Reports
                     </label>
 
-                    <input
-                      type="text"
-                      defaultValue="Star Health Insurance"
-                      className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* POLICY NUMBER */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Policy Number
+                    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+                      <input type="checkbox" />
+                      Final Hospital Bill
                     </label>
 
-                    <input
-                      type="text"
-                      placeholder="Enter policy number..."
-                      className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* CLAIM TYPE */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Claim Type
+                    <label className="flex items-center gap-2 text-[13px] text-slate-700">
+                      <input type="checkbox" />
+                      Discharge Summary
                     </label>
-
-                    <select className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]">
-                      <option>Cashless</option>
-                      <option>Reimbursement</option>
-                    </select>
                   </div>
 
-                  {/* CLAIM AMOUNT */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Claim Amount
-                    </label>
-
-                    <input
-                      type="text"
-                      defaultValue="₹ 5,00,000"
-                      className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* ADMISSION DATE */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Admission Date
-                    </label>
-
-                    <input
-                      type="date"
-                      className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* DISCHARGE DATE */}
-                  <div>
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Expected Discharge Date
-                    </label>
-
-                    <input
-                      type="date"
-                      className="w-full h-[46px] rounded-xl border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* DIAGNOSIS */}
-                  <div className="col-span-2">
-                    <label className="text-[13px] font-semibold text-[#374151]">
-                      Diagnosis / Treatment Details
-                    </label>
-
-                    <textarea
-                      rows={4}
-                      placeholder="Enter diagnosis and treatment details..."
-                      className="w-full rounded-2xl border border-[#e5e7eb] mt-2 p-4 text-[13px] resize-none outline-none focus:border-[#5b5bd6]"
-                    />
-                  </div>
-
-                  {/* DOCUMENT UPLOAD */}
-                  <div className="col-span-2">
-                    <label className="text-[13px] font-semibold text-[#374151]">
+                  <div className="border border-dashed border-slate-300 rounded-md p-5 bg-slate-50">
+                    <label className="block text-[13px] font-semibold text-slate-700 mb-2">
                       Upload Documents
                     </label>
 
-                    <div className="mt-2 border border-dashed border-[#cbd5e1] rounded-2xl p-6 bg-[#f8fafc]">
-                      <input type="file" className="text-[13px]" />
+                    <input
+                      type="file"
+                      multiple
+                      className="w-full text-[13px] outline-none"
+                    />
 
-                      <p className="text-[11px] text-[#6b7280] mt-3">
-                        Upload insurance card, reports, ID proof, bills and
-                        discharge summary
-                      </p>
-                    </div>
+                    <p className="text-xs text-slate-500 mt-3">
+                      Upload Insurance Card, Aadhaar, Bills, Reports, Discharge
+                      Summary and supporting documents.
+                    </p>
                   </div>
                 </div>
               </div>

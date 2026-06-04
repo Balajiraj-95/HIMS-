@@ -32,6 +32,9 @@ import Payments from "../Pages/Billing/Payments";
 import PatientCareProfile from "../Pages/Nursing/PatientCareProfile";
 import Users from "../Pages/Users/Index";
 import Insurance from "../Pages/Insurance/Index";
+import ICMaster from "../Pages/Insurance/ICMaster";
+import TPAMaster from "../Pages/Insurance/TPAMaster";
+import IPMaster from "../Pages/Insurance/IPMaster";
 
 function PageRouting() {
   return (
@@ -73,6 +76,10 @@ function PageRouting() {
         <Route path={APP_ROUTES.CHANGEPASSWORD} element={<ChangePassword />} />
         <Route path={APP_ROUTES.EMERGENCY} element={<Emergency />} />
         <Route path={APP_ROUTES.PAYMENTS} element={<Payments />} />
+        <Route path={APP_ROUTES.PAYMENTS} element={<Payments />} />
+        <Route path={APP_ROUTES.ICMASTER} element={<ICMaster />} />
+        <Route path={APP_ROUTES.TPAMASTER} element={<TPAMaster />} />
+        <Route path={APP_ROUTES.IPMASTER} element={<IPMaster />} />
       </Routes>
     </Router>
   );

@@ -22,9 +22,9 @@ function Charges() {
       service: "Ward A - Bed 12",
       category: "Room Rent",
       qty: "3 Days",
-      unitCost: "₹ 2,500",
+      unitCost: "INR   2,500",
       tax: "15%",
-      total: "₹ 7,950",
+      total: "INR   7,950",
       status: "Paid",
       icon: <FaBed />,
       color: "bg-blue-100 text-blue-600",
@@ -35,9 +35,9 @@ function Charges() {
       service: "CBC Lab Test",
       category: "Lab Test",
       qty: "1",
-      unitCost: "₹ 450",
+      unitCost: "INR   450",
       tax: "15%",
-      total: "₹ 500",
+      total: "INR   500",
       status: "Pending",
       icon: <FaFlask />,
       color: "bg-purple-100 text-purple-600",
@@ -48,9 +48,9 @@ function Charges() {
       service: "Paracetamol 650mg",
       category: "Medicine",
       qty: "2 Tablets",
-      unitCost: "₹ 25",
+      unitCost: "INR   25",
       tax: "15%",
-      total: "₹ 55",
+      total: "INR   55",
       status: "Paid",
       icon: <FaCapsules />,
       color: "bg-orange-100 text-orange-600",
@@ -61,9 +61,9 @@ function Charges() {
       service: "Cardiology Consultation",
       category: "Consultation",
       qty: "1",
-      unitCost: "₹ 1,200",
+      unitCost: "INR   1,200",
       tax: "15%",
-      total: "₹ 1,320",
+      total: "INR   1,320",
       status: "Insurance",
       icon: <FaUserMd />,
       color: "bg-green-100 text-green-600",
@@ -74,9 +74,9 @@ function Charges() {
       service: "ECG Procedure",
       category: "Procedure",
       qty: "1",
-      unitCost: "₹ 850",
+      unitCost: "INR   850",
       tax: "15%",
-      total: "₹ 940",
+      total: "INR   940",
       status: "Pending",
       icon: <FaProcedures />,
       color: "bg-red-100 text-red-600",
@@ -135,29 +135,29 @@ function Charges() {
       </div>
 
       {/* SUMMARY */}
-      <div className="grid grid-cols-4 gap-4 p-5 border-b border-[#edf1f7]">
+      {/* <div className="grid grid-cols-4 gap-4 p-5 border-b border-[#edf1f7]">
         {[
           {
             label: "Total Bill",
-            value: "₹ 48,750",
+            value: "INR   48,750",
             color: "text-[#111827]",
           },
 
           {
             label: "Paid Amount",
-            value: "₹ 25,000",
+            value: "INR   25,000",
             color: "text-green-600",
           },
 
           {
             label: "Pending Amount",
-            value: "₹ 23,750",
+            value: "INR   23,750",
             color: "text-orange-600",
           },
 
           {
             label: "Insurance Coverage",
-            value: "₹ 1,320",
+            value: "INR   1,320",
             color: "text-blue-600",
           },
         ].map((item, index) => (
@@ -176,7 +176,7 @@ function Charges() {
             </h3>
           </div>
         ))}
-      </div>
+      </div> */}
 
       {/* SEARCH */}
       <div className="px-5 py-4 border-b border-[#edf1f7]">
@@ -328,7 +328,7 @@ function Charges() {
               </p>
 
               <h2 className="text-[28px] font-bold text-[#111827] mt-1">
-                ₹ 10,765
+                INR   10,765
               </h2>
             </div>
           </div>
@@ -411,7 +411,7 @@ function Charges() {
 
                   <input
                     type="text"
-                    placeholder="₹ 0.00"
+                    placeholder="INR   0.00"
                     className="w-full h-10 rounded-md border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
                   />
                 </div>
@@ -424,7 +424,7 @@ function Charges() {
 
                   <input
                     type="text"
-                    placeholder="₹ 0.00"
+                    placeholder="INR   0.00"
                     className="w-full h-10 rounded-md border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none focus:border-[#5b5bd6]"
                   />
                 </div>

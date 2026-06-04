@@ -238,7 +238,7 @@ function Payments() {
                       Star Health Insurance
                     </h2>
                     <h3 className="text-sm font-sans font-semibold ">
-                      ₹5,00,000
+                      INR 5,00,000
                     </h3>
                   </div>
                 </div>
@@ -463,7 +463,7 @@ function Payments() {
 
                       <div>
                         <p className="text-[13px] font-semibold text-[#111827]">
-                          ₹ {item.charge}
+                          INR  {item.charge}
                         </p>
                       </div>
 
@@ -475,13 +475,13 @@ function Payments() {
 
                       <div>
                         <p className="text-[13px] font-semibold text-[#16a34a]">
-                          - ₹ {item.discount}
+                          - INR  {item.discount}
                         </p>
                       </div>
 
                       <div>
                         <p className="text-[14px] font-bold text-[#111827]">
-                          ₹ {item.finalAmount}
+                          INR  {item.finalAmount}
                         </p>
                       </div>
                     </div>
@@ -508,7 +508,7 @@ function Payments() {
                     <p className="text-[12px] text-[#6b7280]">Total Amount</p>
 
                     <h3 className="text-[15px] font-bold text-[#111827]">
-                      ₹ {totalAmount}
+                      INR  {totalAmount}
                     </h3>
                   </div>
 
@@ -516,7 +516,7 @@ function Payments() {
                     <p className="text-[12px] text-[#6b7280]">Total Discount</p>
 
                     <h3 className="text-[15px] font-bold text-[#16a34a]">
-                      - ₹ {totalDiscount}
+                      - INR  {totalDiscount}
                     </h3>
                   </div>
 
@@ -526,7 +526,7 @@ function Payments() {
                     </p>
 
                     <h2 className="text-lg font-bold text-[#5b5bd6]">
-                      ₹ {finalAmount}
+                      INR  {finalAmount}
                     </h2>
                   </div>
                 </div>
@@ -618,7 +618,7 @@ function Payments() {
 
                     <input
                       type="text"
-                      placeholder="₹ 0.00"
+                      placeholder="INR  0.00"
                       className="w-full h-10 rounded-lg border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none"
                     />
                   </div>
@@ -640,7 +640,7 @@ function Payments() {
 
                     <input
                       type="text"
-                      placeholder="₹ 0.00"
+                      placeholder="INR  0.00"
                       className="w-full h-10 rounded-lg border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none"
                     />
                   </div>
@@ -719,7 +719,7 @@ function Payments() {
 
                     <input
                       type="text"
-                      placeholder="₹ 0.00"
+                      placeholder="INR  0.00"
                       className="w-full h-10 rounded-lg border border-[#e5e7eb] mt-2 px-4 text-[13px] outline-none"
                     />
                   </div>
@@ -841,16 +841,16 @@ function Payments() {
                             OPD Consultation
                           </td>
 
-                          <td className="px-5 py-4 text-[13px]">₹400</td>
+                          <td className="px-5 py-4 text-[13px]">INR 400</td>
 
                           <td className="px-5 py-4 text-[13px]">2</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹0</td>
+                          <td className="px-5 py-4 text-[13px]">INR 0</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹14</td>
+                          <td className="px-5 py-4 text-[13px]">INR 14</td>
 
                           <td className="px-5 py-4 text-[13px] font-bold">
-                            ₹414
+                            INR 414
                           </td>
                         </tr>
                       </tbody>
@@ -892,16 +892,16 @@ function Payments() {
                             Ward Charges
                           </td>
 
-                          <td className="px-5 py-4 text-[13px]">₹5000</td>
+                          <td className="px-5 py-4 text-[13px]">INR 5000</td>
 
                           <td className="px-5 py-4 text-[13px]">1 Day</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹0</td>
+                          <td className="px-5 py-4 text-[13px]">INR 0</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹900</td>
+                          <td className="px-5 py-4 text-[13px]">INR 900</td>
 
                           <td className="px-5 py-4 text-[13px] font-bold">
-                            ₹5900
+                            INR 5900
                           </td>
                         </tr>
                       </tbody>
@@ -941,16 +941,16 @@ function Payments() {
                         <tr className="border-t border-[#edf1f7]">
                           <td className="px-5 py-4 text-[13px]">PHAB257</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹322</td>
+                          <td className="px-5 py-4 text-[13px]">INR 322</td>
 
                           <td className="px-5 py-4 text-[13px]">1</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹5</td>
+                          <td className="px-5 py-4 text-[13px]">INR 5</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹24</td>
+                          <td className="px-5 py-4 text-[13px]">INR 24</td>
 
                           <td className="px-5 py-4 text-[13px] font-bold">
-                            ₹346
+                            INR 346
                           </td>
                         </tr>
                       </tbody>
@@ -990,16 +990,16 @@ function Payments() {
                         <tr className="border-t border-[#edf1f7]">
                           <td className="px-5 py-4 text-[13px]">PATB382</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹3000</td>
+                          <td className="px-5 py-4 text-[13px]">INR 3000</td>
 
                           <td className="px-5 py-4 text-[13px]">1</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹600</td>
+                          <td className="px-5 py-4 text-[13px]">INR 600</td>
 
-                          <td className="px-5 py-4 text-[13px]">₹450</td>
+                          <td className="px-5 py-4 text-[13px]">INR 450</td>
 
                           <td className="px-5 py-4 text-[13px] font-bold">
-                            ₹2850
+                            INR 2850
                           </td>
                         </tr>
                       </tbody>
@@ -1039,14 +1039,14 @@ function Payments() {
                             id: "TRID3782",
                             date: "11/05/2024 04:00 PM",
                             mode: "Online",
-                            amount: "₹220",
+                            amount: "INR 220",
                           },
 
                           {
                             id: "TRID3836",
                             date: "25/05/2024 11:19 AM",
                             mode: "Cash",
-                            amount: "₹5900",
+                            amount: "INR 5900",
                           },
                         ].map((item, index) => (
                           <tr key={index} className="border-t border-[#edf1f7]">
@@ -1084,7 +1084,7 @@ function Payments() {
                         </p>
 
                         <h3 className="text-[15px] font-bold text-[#111827]">
-                          ₹12025.20
+                          INR 12025.20
                         </h3>
                       </div>
 
@@ -1094,7 +1094,7 @@ function Payments() {
                         </p>
 
                         <h3 className="text-[15px] font-bold text-[#16a34a]">
-                          ₹6695.00
+                          INR 6695.00
                         </h3>
                       </div>
 
@@ -1104,7 +1104,7 @@ function Payments() {
                         </p>
 
                         <h3 className="text-[15px] font-bold text-[#f59e0b]">
-                          ₹0.00
+                          INR 0.00
                         </h3>
                       </div>
 
@@ -1114,7 +1114,7 @@ function Payments() {
                         </p>
 
                         <h2 className="text-[22px] font-bold text-[#ef4444]">
-                          ₹5330.20
+                          INR 5330.20
                         </h2>
                       </div>
                     </div>
@@ -1256,11 +1256,11 @@ function Payments() {
                               {[
                                 "S.No",
                                 "Services",
-                                "Price(₹)",
+                                "Price(INR )",
                                 "Qty",
                                 "Tax",
                                 "Discount",
-                                "Amount(₹)",
+                                "Amount(INR )",
                               ].map((item, index) => (
                                 <th
                                   key={index}
@@ -1281,7 +1281,7 @@ function Payments() {
                                 qty: "1",
                                 tax: "15%",
                                 discount: "5%",
-                                amount: "₹250",
+                                amount: "INR 250",
                               },
 
                               {
@@ -1291,7 +1291,7 @@ function Payments() {
                                 qty: "1",
                                 tax: "18%",
                                 discount: "10%",
-                                amount: "₹6000",
+                                amount: "INR 6000",
                               },
 
                               {
@@ -1301,7 +1301,7 @@ function Payments() {
                                 qty: "1",
                                 tax: "12%",
                                 discount: "5%",
-                                amount: "₹3500",
+                                amount: "INR 3500",
                               },
 
                               {
@@ -1311,7 +1311,7 @@ function Payments() {
                                 qty: "4",
                                 tax: "18%",
                                 discount: "8%",
-                                amount: "₹6000",
+                                amount: "INR 6000",
                               },
 
                               {
@@ -1321,7 +1321,7 @@ function Payments() {
                                 qty: "4",
                                 tax: "10%",
                                 discount: "3%",
-                                amount: "₹4000",
+                                amount: "INR 4000",
                               },
 
                               {
@@ -1331,7 +1331,7 @@ function Payments() {
                                 qty: "4",
                                 tax: "15%",
                                 discount: "5%",
-                                amount: "₹4000",
+                                amount: "INR 4000",
                               },
                             ].map((item, index) => (
                               <tr key={index}>
@@ -1344,7 +1344,7 @@ function Payments() {
                                 </td>
 
                                 <td className="border border-[#d1d5db] px-4 py-3 text-[13px]">
-                                  ₹{item.price}
+                                  INR {item.price}
                                 </td>
 
                                 <td className="border border-[#d1d5db] px-4 py-3 text-[13px]">
@@ -1375,29 +1375,29 @@ function Payments() {
                             {[
                               {
                                 label: "Subtotal",
-                                value: "₹22,150",
+                                value: "INR 22,150",
                               },
 
                               {
                                 label: "Tax (15%)",
-                                value: "₹1,993.50",
+                                value: "INR 1,993.50",
                                 red: true,
                               },
 
                               {
                                 label: "Discount (5%)",
-                                value: "-₹1,107.25",
+                                value: "-INR 1,107.25",
                                 green: true,
                               },
 
                               {
                                 label: "Total Amount",
-                                value: "₹20,030",
+                                value: "INR 20,030",
                                 bold: true,
                               },
                               {
                                 label: "Paid Amount",
-                                value: "₹10,030",
+                                value: "INR 10,030",
                                 bold: true,
                               },
                             ].map((item, index) => (
@@ -1438,7 +1438,7 @@ function Payments() {
                             </span>
 
                             <h2 className="text-sm font-sans font-bold">
-                              ₹10,000
+                              INR 10,000
                             </h2>
                           </div>
                         </div>
