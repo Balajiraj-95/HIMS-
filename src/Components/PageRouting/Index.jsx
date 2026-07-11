@@ -35,6 +35,31 @@ import Insurance from "../Pages/Insurance/Index";
 import ICMaster from "../Pages/Insurance/ICMaster";
 import TPAMaster from "../Pages/Insurance/TPAMaster";
 import IPMaster from "../Pages/Insurance/IPMaster";
+import ItemMaster from "../Pages/Inventory/pages/itemManagement/ItemMaster";
+import ItemCategories from "../Pages/Inventory/pages/itemManagement/ItemCategories";
+import Formulary from "../Pages/Inventory/pages/itemManagement/Formulary";
+import StoreList from "../Pages/Inventory/pages/storeManagement/StoreList";
+import LocationHierarchy from "../Pages/Inventory/pages/storeManagement/LocationHierarchy";
+import StorageBins from "../Pages/Inventory/pages/storeManagement/StorageBins";
+import PurchaseRequisition from "../Pages/Inventory/pages/procurement/PurchaseRequisition";
+import PurchaseOrders from "../Pages/Inventory/pages/procurement/PurchaseOrders";
+import GRN from "../Pages/Inventory/pages/procurement/GRN";
+import PurchaseInvoice from "../Pages/Inventory/pages/procurement/PurchaseInvoice";
+import SupplierMaster from "../Pages/Inventory/pages/supplierManagement/SupplierMaster";
+import SupplierPerformance from "../Pages/Inventory/pages/supplierManagement/SupplierPerformance";
+import CurrentStock from "../Pages/Inventory/pages/inventory/CurrentStock";
+import BatchManagement from "../Pages/Inventory/pages/inventory/BatchManagement";
+import ExpiryTracking from "../Pages/Inventory/pages/inventory/ExpiryTracking";
+import StockLedger from "../Pages/Inventory/pages/inventory/StockLedger";
+import PhysicalStockCount from "../Pages/Inventory/pages/stockAdjustment/PhysicalStockCount";
+import StockMovement from "../Pages/Inventory/pages/stockAdjustment/StockMovement";
+import ReturnFromPatient from "../Pages/Inventory/pages/transfers/ReturnFromPatient";
+import ReturnToSupplier from "../Pages/Inventory/pages/transfers/ReturnToSupplier";
+import Quarantine from "../Pages/Inventory/pages/transfers/Quarantine";
+import Dispensing from "../Pages/Inventory/pages/pharmacyIntegration/Dispensing";
+import PrescriptionFulfillment from "../Pages/Inventory/pages/pharmacyIntegration/PrescriptionFulfillment";
+import ReorderManagement from "../Pages/Inventory/pages/pharmacyIntegration/ReorderManagement";
+import Reports from "../Pages/Inventory/pages/reports/Reports";
 
 function PageRouting() {
   return (
@@ -80,6 +105,31 @@ function PageRouting() {
         <Route path={APP_ROUTES.ICMASTER} element={<ICMaster />} />
         <Route path={APP_ROUTES.TPAMASTER} element={<TPAMaster />} />
         <Route path={APP_ROUTES.IPMASTER} element={<IPMaster />} />
+        <Route path={APP_ROUTES.ITEMMASTER} element={<ItemMaster />} />
+        <Route path={APP_ROUTES.ITEMCATEGORIES} element={<ItemCategories />} />
+        <Route path={APP_ROUTES.FORMULARY} element={<Formulary />} />
+        <Route path={APP_ROUTES.STORE_LIST} element={<StoreList />} />
+        <Route path={APP_ROUTES.LOCATION_HIERARCHY} element={<LocationHierarchy />} />
+        <Route path={APP_ROUTES.STORAGE_BIN} element={<StorageBins />} />
+        <Route path={APP_ROUTES.PURCHASE_REQUISITION} element={<PurchaseRequisition />} />
+        <Route path={APP_ROUTES.PURCHASE_ORDERS} element={<PurchaseOrders />} />
+        <Route path={APP_ROUTES.GRN} element={<GRN />} />
+        <Route path={APP_ROUTES.PURCHASE_INVOICE} element={<PurchaseInvoice />} />
+        <Route path={APP_ROUTES.SUPPLIER_MASTER} element={<SupplierMaster />} />
+        <Route path={APP_ROUTES.SUPPLIER_PERFORMANCE} element={<SupplierPerformance />} />
+        <Route path={APP_ROUTES.CURRENT_STOCK} element={<CurrentStock />} />
+        <Route path={APP_ROUTES.BATCH_MANAGEMENT} element={<BatchManagement />} />
+        <Route path={APP_ROUTES.EXPIRY_TRACKING} element={<ExpiryTracking />} />
+        <Route path={APP_ROUTES.STOCK_LEDGER} element={<StockLedger />} />
+        <Route path={APP_ROUTES.PHYSICAL_STOCK_COUNT} element={<PhysicalStockCount />} />
+        <Route path={APP_ROUTES.STOCK_MOVEMENT} element={<StockMovement />} />
+        <Route path={APP_ROUTES.RETURN_FROM_PATIENT} element={<ReturnFromPatient />} />
+        <Route path={APP_ROUTES.RETURN_TO_SUPPLIER} element={<ReturnToSupplier />} />
+        <Route path={APP_ROUTES.QUARANTINE} element={<Quarantine />} />
+        <Route path={APP_ROUTES.DISPENSING} element={<Dispensing />} />
+        <Route path={APP_ROUTES.PRESCRIPTION_FULFILLMENT} element={<PrescriptionFulfillment />} />
+        <Route path={APP_ROUTES.REORDER_MANAGEMENT} element={<ReorderManagement />} />
+        <Route path={APP_ROUTES.INVENTORY_REPORTS} element={<Reports />} />
       </Routes>
     </Router>
   );

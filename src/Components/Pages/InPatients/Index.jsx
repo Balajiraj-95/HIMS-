@@ -79,7 +79,7 @@ function IPD() {
       bed: "ICU-04",
       diagnosis: "Cardiac Arrest",
       admissionDate: "23 May 2026",
-      status: "Critical",
+      status: "Admitted",
     },
 
     {
@@ -93,7 +93,7 @@ function IPD() {
       bed: "P-08",
       diagnosis: "Diabetes",
       admissionDate: "20 May 2026",
-      status: "Under Treatment",
+      status: "Admitted",
     },
 
     {
@@ -336,8 +336,14 @@ function IPD() {
               </div>
 
               <div className="p-5 grid grid-cols-2 gap-4">
-                <InputField label="Patient Name" placeholder="Enter patient name" />
-                <InputField label="Mobile Number" placeholder="Enter mobile number" />
+                <InputField
+                  label="Patient Name"
+                  placeholder="Enter patient name"
+                />
+                <InputField
+                  label="Mobile Number"
+                  placeholder="Enter mobile number"
+                />
                 <InputField label="Age" placeholder="Enter age" />
 
                 <SelectField
@@ -460,7 +466,17 @@ function IPD() {
                       className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:ring-1 focus:ring-teal-500"
                     />
                   </div>
+                  <div>
+                    <label className="text-xs font-semibold text-gray-600 mb-1 block">
+                      Date
+                    </label>
 
+                    <input
+                      type="date"
+                      placeholder="Select Date"
+                      className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:ring-1 focus:ring-teal-500"
+                    />
+                  </div>
                   {/* Doctor */}
                   <div>
                     <label className="text-xs font-semibold text-gray-600 mb-1 flex items-center gap-2">
@@ -516,19 +532,17 @@ function IPD() {
                       <option>Night</option>
                     </select>
                   </div>
-                </div>
+                  {/* Notes */}
+                  <div className="mt-4">
+                    <label className="text-xs font-semibold text-gray-600 mb-1 block">
+                      Time
+                    </label>
 
-                {/* Notes */}
-                <div className="mt-4">
-                  <label className="text-xs font-semibold text-gray-600 mb-1 block">
-                    Notes
-                  </label>
-
-                  <textarea
-                    rows={3}
-                    placeholder="Enter notes..."
-                    className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none resize-none focus:ring-1 focus:ring-teal-500"
-                  />
+                    <input
+                      type="time"
+                      className="w-full border border-gray-200 rounded-xl px-3 py-2.5 text-sm outline-none focus:ring-1 focus:ring-teal-500"
+                    />
+                  </div>
                 </div>
 
                 {/* Footer Buttons */}

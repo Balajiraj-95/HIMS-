@@ -3,6 +3,30 @@
 @tailwind utilities;
 
 
+:root {
+  --bg: #F4F5F7;
+  --surface: #FFFFFF;
+  --surface-2: #FAFBFC;
+  --ink: #152238;
+  --ink-soft: #3A4657;
+  --muted: #6E7A8A;
+  --faint: #98A2B0;
+  --border: #E3E6EB;
+  --border-soft: #EDEFF2;
+  --primary: #1F5C52;
+  --primary-dark: #153F38;
+  --primary-light: #E4EFEC;
+  --accent: #3D5A99;
+  --accent-light: #E9EDF7;
+  --success: #2E8B57;
+  --success-bg: #E7F5EC;
+  --warning: #B9781E;
+  --warning-bg: #FBF0DC;
+  --critical: #C0432D;
+  --critical-bg: #FBEAE6;
+}
+
+
 
 
 .primary{

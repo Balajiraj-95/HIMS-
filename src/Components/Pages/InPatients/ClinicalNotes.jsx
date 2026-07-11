@@ -15,7 +15,7 @@ function ClinicalNotes() {
       {/* TOP HEADER */}
       <div className="px-4 py-4 border-b border-[#edf1f7] flex items-center justify-between">
         {/* LEFT */}
-        <div>
+          <div>
           <h2 className="text-[16px] font-bold text-[#111827]">
             Doctor / Nurse Notes
           </h2>
@@ -23,16 +23,20 @@ function ClinicalNotes() {
           <p className="text-[11px] text-[#6b7280] mt-1">
             Doctor & nurse observations for inpatient treatment
           </p>
-        </div>
-
+  
+                  </div>
         {/* BUTTON */}
-        <button
+        {/* <button
           onClick={() => setOpenModal(true)}
           className="h-8 px-4 rounded-md bg-[#5b5bd6] text-white text-[11px] font-semibold flex items-center gap-2 hover:bg-[#4b4bc7]"
         >
           <FaPlus className="text-[10px]" />
           Add Notes
-        </button>
+        </button> */}
+           <input
+                    type="date"
+                    className="h-8 rounded-md border border-[#e5e7eb] bg-white px-4 text-[13px] font-semibold text-[#111827] outline-none focus:border-[#5b5bd6]"
+                  />
       </div>
 
       {/* CONTENT */}

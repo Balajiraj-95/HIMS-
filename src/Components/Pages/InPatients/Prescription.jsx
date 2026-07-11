@@ -95,13 +95,13 @@ function Prescription() {
         </div>
 
         {/* RIGHT */}
-        <button
+        {/* <button
           onClick={() => setOpenModal(true)}
           className="h-8 px-3 rounded-md font-sans bg-[#5b5bd6] text-white text-[13px] font-semibold flex items-center gap-2 hover:bg-[#4c4cc7]"
         >
           <FaPlus className="text-[12px]" />
           Add Prescription
-        </button>
+        </button> */}
       </div>
 
       {/* SEARCH */}

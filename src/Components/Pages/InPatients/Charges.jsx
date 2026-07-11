@@ -327,7 +327,7 @@ function Charges() {
                 Grand Total
               </p>
 
-              <h2 className="text-[28px] font-bold text-[#111827] mt-1">
+              <h2 className="text-lg font-sans font-bold text-[#111827] mt-1">
                 INR   10,765
               </h2>
             </div>

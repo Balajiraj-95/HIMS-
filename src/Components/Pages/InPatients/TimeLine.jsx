@@ -106,7 +106,8 @@ function Timeline() {
     <div className="bg-white border border-[#e9edf5] rounded-[24px] overflow-hidden">
 
       {/* HEADER */}
-      <div className="px-5 py-4 border-b border-[#edf1f7]">
+      <div className="px-5 py-4 border-b border-[#edf1f7] flex justify-between">
+        <div>
         <h2 className="text-[18px] font-bold text-[#111827]">
           Patient Care Timeline
         </h2>
@@ -114,6 +115,11 @@ function Timeline() {
         <p className="text-[12px] text-[#6b7280] mt-1">
           Upcoming treatments, medications & clinical activities
         </p>
+        </div>
+           <input
+                    type="date"
+                    className="h-8 rounded-md border border-[#e5e7eb] bg-white px-4 text-[13px] font-semibold text-[#111827] outline-none focus:border-[#5b5bd6]"
+                  />
       </div>
 
       {/* TIMELINE */}

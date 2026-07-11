@@ -1,253 +1,113 @@
-import React, { useState } from "react";
-import {
-  FaFlask,
-  FaSearch,
-  FaEllipsisV,
-  FaCheckCircle,
-  FaClock,
-  FaExclamationTriangle,
-} from "react-icons/fa";
+import { FiSearch, FiDownload, FiEye } from "react-icons/fi";
 
-function Labs() {
-  const [search, setSearch] = useState("");
+const reports = [
+  {
+    id: "LAB-1008",
+    test: "CBC",
+    sample: "01 Jul 2026",
+    report: "01 Jul 2026",
+    doctor: "Dr. Hari",
+    status: "Completed",
+  },
+  {
+    id: "LAB-1007",
+    test: "LFT",
+    sample: "30 Jun 2026",
+    report: "30 Jun 2026",
+    doctor: "Dr. Hari",
+    status: "Completed",
+  },
+  {
+    id: "LAB-1006",
+    test: "Blood Sugar",
+    sample: "30 Jun 2026",
+    report: "-",
+    doctor: "Dr. Hari",
+    status: "Pending",
+  },
+  {
+    id: "LAB-1005",
+    test: "Thyroid",
+    sample: "29 Jun 2026",
+    report: "-",
+    doctor: "Dr. Hari",
+    status: "Pending",
+  },
+];
 
-  const labsData = [
-    {
-      testName: "Complete Blood Count (CBC)",
-      department: "Pathology",
-      collectedBy: "Nurse Kavya (9005)",
-      lab: "In-House Pathology Lab",
-      collectedDate: "15.01.2026",
-      expectedDate: "15.01.2026",
-      approvedBy: "Dr. Sharma (9011)",
-      approvedDate: "15.01.2026",
-      status: "Completed",
-    },
-
-    {
-      testName: "Liver Function Test (LFT)",
-      department: "Biochemistry",
-      collectedBy: "Nurse Priya (9008)",
-      lab: "Central Diagnostic Lab",
-      collectedDate: "15.01.2026",
-      expectedDate: "16.01.2026",
-      approvedBy: "Pending",
-      approvedDate: "--",
-      status: "Processing",
-    },
-
-    {
-      testName: "Troponin I",
-      department: "Cardiology",
-      collectedBy: "Nurse Arjun (9010)",
-      lab: "Cardiac Marker Lab",
-      collectedDate: "15.01.2026",
-      expectedDate: "15.01.2026",
-      approvedBy: "Dr. Monica (9015)",
-      approvedDate: "15.01.2026",
-      status: "Critical",
-    },
-
-    {
-      testName: "Urine Routine",
-      department: "Microbiology",
-      collectedBy: "Nurse Kavya (9005)",
-      lab: "Microbiology Lab",
-      collectedDate: "14.01.2026",
-      expectedDate: "15.01.2026",
-      approvedBy: "Dr. Reena (9009)",
-      approvedDate: "15.01.2026",
-      status: "Completed",
-    },
-  ];
-
-  const filteredData = labsData.filter((item) =>
-    item.testName.toLowerCase().includes(search.toLowerCase()),
-  );
-
-  const getStatusStyle = (status) => {
-    switch (status) {
-      case "Completed":
-        return "bg-green-100 text-green-600";
-
-      case "Processing":
-        return "bg-orange-100 text-orange-600";
-
-      case "Critical":
-        return "bg-red-100 text-red-600";
-
-      default:
-        return "bg-gray-100 text-gray-600";
-    }
-  };
-
+export default function Labs() {
   return (
-    <div className="bg-white border border-[#e9edf5] rounded-[22px] overflow-hidden">
-      {/* HEADER */}
-      <div className="px-5 py-4 border-b border-[#edf1f7] flex items-center justify-between">
-        {/* LEFT */}
-        <div className="flex items-center gap-3">
-          <div className="w-10 h-10 rounded-xl bg-[#eef2ff] flex items-center justify-center text-[#5b5bd6]">
-            <FaFlask className="text-[18px]" />
-          </div>
-
-          <div>
-            <h2 className="text-[18px] font-bold text-[#111827]">Labs</h2>
-
-            <p className="text-[12px] text-[#6b7280] mt-1">
-              Patient Laboratory Reports & Status
-            </p>
-          </div>
-        </div>
-
-        {/* RIGHT */}
-        <div className="flex items-center gap-3">
-          <div className="bg-green-100 text-green-600 text-[12px] font-semibold px-3 py-2 rounded-xl">
-            12 Completed
-          </div>
-
-          <div className="bg-orange-100 text-orange-600 text-[12px] font-semibold px-3 py-2 rounded-xl">
-            3 Processing
-          </div>
-
-          <div className="bg-red-100 text-red-600 text-[12px] font-semibold px-3 py-2 rounded-xl">
-            1 Critical
-          </div>
-        </div>
-      </div>
-
-      {/* SEARCH */}
-      <div className="px-5 py-4 border-b border-[#edf1f7]">
-        <div className="relative w-[320px]">
-          <FaSearch className="absolute top-3 left-3 text-[#9ca3af] text-[13px]" />
-
+    <div className="rounded-lg border bg-white">
+      {/* Header */}
+      <div className="flex items-center justify-between border-b p-4">
+        <h2 className="text-sm font-semibold text-[#3b3f97]">Lab Reports</h2>
+        <div className="flex gap-3">
           <input
-            type="text"
-            placeholder="Search test name..."
-            value={search}
-            onChange={(e) => setSearch(e.target.value)}
-            className="w-full h-[40px] rounded-xl border border-[#e5e7eb] bg-[#f8fafc] pl-10 pr-4 text-[13px] outline-none focus:border-[#5b5bd6]"
+            type="date"
+            className="h-8 rounded-md border border-[#e5e7eb] bg-white px-4 text-[13px] font-semibold text-[#111827] outline-none focus:border-[#5b5bd6]"
           />
+          <div className="relative">
+            <FiSearch className="absolute left-3 top-2.5 text-gray-400" />
+            <input
+              type="text"
+              placeholder="Search..."
+              className="rounded-lg border py-2 pl-9 pr-3 text-xs outline-none"
+            />
+          </div>
         </div>
       </div>
 
-      {/* TABLE */}
+      {/* Table */}
       <div className="overflow-x-auto">
-        <div className="min-w-[1180px]">
-          {/* TABLE HEADER */}
-          <div className="grid grid-cols-[240px_120px_230px_140px_220px_100px_70px] gap-4 px-5 py-4 bg-[#f8fafc] border-b border-[#edf1f7]">
-            <h3 className="text-[12px] font-bold text-[#374151]">Test Name</h3>
+        <table className="min-w-full text-xs">
+          <thead className="bg-gray-50 text-gray-700">
+            <tr>
+              <th className="p-3 text-left">Report ID</th>
+              <th className="p-3 text-left">Test</th>
+              <th className="p-3 text-left">Sample Date</th>
+              <th className="p-3 text-left">Report Date</th>
+              <th className="p-3 text-left">Doctor</th>
+              <th className="p-3 text-left">Status</th>
+              <th className="p-3 text-center">Action</th>
+            </tr>
+          </thead>
 
-            <h3 className="text-[12px] font-bold text-[#374151]">Department</h3>
+          <tbody>
+            {reports.map((item, i) => (
+              <tr key={i} className="border-t hover:bg-gray-50">
+                <td className="p-3">{item.id}</td>
+                <td className="p-3 font-medium">{item.test}</td>
+                <td className="p-3">{item.sample}</td>
+                <td className="p-3">{item.report}</td>
+                <td className="p-3">{item.doctor}</td>
 
-            <h3 className="text-[12px] font-bold text-[#374151]">
-              Sample Collected
-            </h3>
-
-            <h3 className="text-[12px] font-bold text-[#374151]">
-              Expected Date
-            </h3>
-
-            <h3 className="text-[12px] font-bold text-[#374151]">
-              Approved By
-            </h3>
-
-            <h3 className="text-[12px] font-bold text-[#374151]">Status</h3>
-
-            <h3 className="text-[12px] font-bold text-[#374151] text-center">
-              Action
-            </h3>
-          </div>
-
-          {/* TABLE CONTENT */}
-          <div className="divide-y divide-[#edf1f7]">
-            {filteredData.map((item, index) => (
-              <div
-                key={index}
-                className="grid grid-cols-[240px_120px_230px_140px_220px_100px_70px] gap-4 px-5 py-5 hover:bg-[#fafbff] transition-all duration-200"
-              >
-                {/* TEST NAME */}
-                <div>
-                  <p className="text-[13px] font-semibold text-[#111827] leading-5">
-                    {item.testName}
-                  </p>
-                </div>
-
-                {/* DEPARTMENT */}
-                <div>
-                  <p className="text-[12px] text-[#374151] font-medium">
-                    {item.department}
-                  </p>
-                </div>
-
-                {/* SAMPLE COLLECTED */}
-                <div>
-                  <p className="text-[12px] font-semibold text-[#111827]">
-                    {item.collectedBy}
-                  </p>
-
-                  <p className="text-[11px] text-[#6b7280] mt-1">{item.lab}</p>
-
-                  <p className="text-[11px] text-[#6b7280] mt-1">
-                    {item.collectedDate}
-                  </p>
-                </div>
-
-                {/* EXPECTED DATE */}
-                <div>
-                  <p className="text-[12px] text-[#374151] font-medium">
-                    {item.expectedDate}
-                  </p>
-                </div>
-
-                {/* APPROVED */}
-                <div>
-                  <p className="text-[12px] font-semibold text-[#111827]">
-                    {item.approvedBy}
-                  </p>
-
-                  <p className="text-[11px] text-[#6b7280] mt-1">
-                    {item.approvedDate}
-                  </p>
-                </div>
-
-                {/* STATUS */}
-                <div>
-                  <div
-                    className={`inline-flex text-[11px] font-semibold px-3 py-1 rounded-md ${getStatusStyle(
-                      item.status,
-                    )}`}
+                <td className="p-3">
+                  <span
+                    className={`rounded px-2 py-1 text-[10px] ${
+                      item.status === "Completed"
+                        ? "bg-green-100 text-green-700"
+                        : "bg-orange-100 text-orange-700"
+                    }`}
                   >
                     {item.status}
+                  </span>
+                </td>
+
+                <td className="p-3">
+                  <div className="flex gap-3 justify-center">
+                    <button className="rounded border p-2 text-blue-600 hover:bg-blue-50">
+                      <FiEye size={14} />
+                    </button>
+                    <button className="rounded border p-2 text-blue-600 hover:bg-blue-50">
+                      <FiDownload size={14} />
+                    </button>
                   </div>
-                </div>
-
-                {/* ACTION */}
-                <div className="flex items-start justify-center">
-                  <button className="w-8 h-8 rounded-lg border border-[#e5e7eb] flex items-center justify-center text-[#6b7280] hover:bg-[#f4f6fb]">
-                    <FaEllipsisV className="text-[12px]" />
-                  </button>
-                </div>
-              </div>
+                </td>
+              </tr>
             ))}
-          </div>
-
-          {/* FOOTER */}
-          <div className="px-5 py-4 border-t border-[#edf1f7] flex items-center justify-between">
-            <p className="text-[12px] text-[#6b7280]">
-              Records: 1 to {filteredData.length} of {filteredData.length}
-            </p>
-
-            <div className="flex items-center gap-2">
-              <button className="w-8 h-8 rounded-lg border border-[#e5e7eb] text-[#6b7280] text-[12px]">
-                1
-              </button>
-            </div>
-          </div>
-        </div>
+          </tbody>
+        </table>
       </div>
     </div>
   );
 }
-
-export default Labs;

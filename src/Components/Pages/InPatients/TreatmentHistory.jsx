@@ -93,7 +93,8 @@ function TreatmentHistory() {
   return (
     <div className="bg-white border border-[#e9edf5] rounded-[22px] overflow-hidden">
       {/* HEADER */}
-      <div className="px-5 py-4 border-b border-[#edf1f7]">
+      <div className="px-5 py-4 border-b border-[#edf1f7] flex justify-between">
+        <div>
         <h2 className="text-[18px] font-bold text-[#111827]">
           Treatment History
         </h2>
@@ -101,6 +102,11 @@ function TreatmentHistory() {
         <p className="text-[12px] text-[#6b7280] mt-1">
           Complete patient activity & clinical history
         </p>
+        </div>
+           <input
+                    type="date"
+                    className="h-8 rounded-md border border-[#e5e7eb] bg-white px-4 text-[13px] font-semibold text-[#111827] outline-none focus:border-[#5b5bd6]"
+                  />
       </div>
 
       {/* TIMELINE */}
